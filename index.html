@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hotel Booking Agent</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <h2>Bookings</h2>
+      <ul id="sessionList" class="session-list"></ul>
+      <button id="newBookingBtn">+ New Booking</button>
+    </aside>
+
+    <main class="chat-container">
+      <h1>Hotel Booking Assistant</h1>
+      <div id="chat" class="chat"></div>
+      <form id="userForm" class="controls">
+        <input id="userInput" autocomplete="off" placeholder="Type your message..." />
+        <button type="submit">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
